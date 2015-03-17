@@ -18,3 +18,9 @@ Quake has two channels that everything that happens goes through. One is text-ba
 You can set rating thresholds in the config. ```MinimumRating``` sets a minimum requirement, ```MaximumRating``` sets a maximum. Note that ```AllowSpectators``` is set to ```True``` by default, which will allow players to spectate, but not play. Set this to ```False``` if you want them to be kicked automatically.
 
 Not to be confused with ```FloorRating``` and ```CeilingRating```, which will only set the rating of a player below or above those settings to whatever you've set them to.
+
+## Why does my bot have permission level 0?
+
+This happens when the ```Nickname``` field in the config is set incorrectly. You're supposed to set that to exactly the same name as the name of the account your bot is running. If my bot's name is MinoBot, the line would look like this:
+
+```Nickname: MinoBot```
