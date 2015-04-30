@@ -1,8 +1,6 @@
 ## Why does Minjection fail to inject?
 
-If you're on Windows XP, then switch to another injector, such as Winject.
-
-If you're on Windows Vista or later, then every single case someone has had an issue with injection, it's been because they are missing one or more DLLs. This could be the MinHook DLL, the Boost DLL, the Python DLL or the Visual C++ DLLs.
+Every single case someone has had an issue with injection, it's been because they are missing one or more DLLs. This could be the MinHook DLL, the Boost DLL, the Python DLL or the Visual C++ DLLs.
 
 1. Download the x86 version of [Dependency Walker](http://www.dependencywalker.com/).
 2. Put minqlbot.dll in the same folder as quakelive.exe. 
